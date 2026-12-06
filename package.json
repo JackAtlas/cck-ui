@@ -40,8 +40,8 @@
     "vue": "catalog:"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@storybook/vue3-vite": "^10.6.10",
     "@types/fs-extra": "^11.0.4",
     "@types/jsdom": "^28.0.3",
