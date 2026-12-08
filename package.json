@@ -80,7 +80,7 @@
     "typescript": "^6.0.3",
     "unplugin-vue": "^7.2.0",
     "version-next": "^1.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^4.1.10",
     "yargs": "^18.2.0",
     "zx": "^8.8.5"
