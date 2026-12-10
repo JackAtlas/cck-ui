@@ -45,7 +45,7 @@
     "@storybook/vue3-vite": "^10.6.10",
     "@types/fs-extra": "^11.0.4",
     "@types/jsdom": "^28.0.3",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/yargs": "^17.0.35",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitejs/plugin-vue-jsx": "^5.1.7",
