@@ -64,7 +64,7 @@
     "new-github-release-url": "^2.0.0",
     "open": "^11.0.4",
     "oxfmt": "^0.59.0",
-    "oxlint": "^1.74.0",
+    "oxlint": "^1.97.0",
     "postcss": "^8.5.34",
     "postcss-modules": "^9.1.4",
     "postcss-preset-cck": "^1.0.2",
